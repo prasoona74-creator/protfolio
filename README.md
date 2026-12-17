@@ -35,3 +35,4 @@ There is no server. A valid form opens the visitor's email app with the message 
 ## Deploy
 Upload the folder contents to GitHub Pages, Netlify or any static host.
 Fonts load from Google Fonts, with system fonts as the offline fallback.
+Portfolio website deployment setup.
